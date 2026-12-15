@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h2>Student Profile & Marks Management</h2>
+
+    <form id="studentForm">
+        <input type="text" id="firstName" placeholder="First Name" required>
+        <input type="text" id="lastName" placeholder="Last Name" required>
+        <input type="text" id="rollNo" placeholder="Roll Number" required>
+        <input type="number" id="age" placeholder="Age" required>
+        <input type="text" id="department" placeholder="Department" required>
+        <input type="number" id="semester" placeholder="Semester" required>
+        <input type="number" id="marks1" placeholder="Subject 1 Marks" required>
+        <input type="number" id="marks2" placeholder="Subject 2 Marks" required>
+        <input type="number" id="marks3" placeholder="Subject 3 Marks" required>
+        <button type="submit">Add Student</button>
+    </form>
+
+    <input type="text" id="search" placeholder="Search by Name or Roll No" onkeyup="searchStudent()">
+
+    <table>
+        <thead>
+            <tr>
+                <th>Roll No</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Department</th>
+                <th>Semester</th>
+                <th>Total</th>
+                <th>Percentage</th>
+                <th>Grade</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+    <script src="./app.js"></script>
+</body>
+</html>
